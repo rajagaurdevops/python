@@ -668,5 +668,6 @@ print(f"Total Even Numbers: {even_count}")
 | **[`if_elif_else.py`](./if_elif_else.py)** | Conditionals | Boolean logic, `if`, `elif`, `else`, nested conditionals, odd/even check |
 | **[`loops_detiels.py`](./loops_detiels.py)** | Loops & Range | `while`, `for`, `range(start, stop, step)`, `break`, `continue`, `pass` |
 | **[`string-modify.py`](./string-modify.py)** | String Methods | `.upper()`, `.lower()`, `.strip()`, `.replace()`, `.split()`, f-strings |
+| **[`args_kwargs_scope.py`](./args_kwargs_scope.py)** | Advanced Functions & Scope | Positional/Keyword args, `*args`, `**kwargs`, LEGB scope, `global`, `nonlocal` closures |
 | **[`questions.py`](./questions.py)** | Logic Practice | Algorithm challenges, array sorting, string manipulation problems |
 | **[`birthday.py`](./birthday.py)** | Date Automation | `datetime` manipulation, age calculators, leap year logic |
