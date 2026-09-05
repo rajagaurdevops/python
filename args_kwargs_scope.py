@@ -2,8 +2,7 @@
 # Python *args and **kwargs
 # ============================================================
 #
-# Sometimes we do not know how many arguments will be passed
-# to a function.
+# Sometimes we do not know how many arguments will be passed to a function.
 #
 # *args  -> accepts any number of positional arguments
 #           and stores them as a tuple.
@@ -36,7 +35,6 @@ def my_function(*args):
     print("Second argument:", args[1])
     print("All arguments:", args)
 
-
 my_function("Emil", "Tobias", "Linus")
 
 # ============================================================
@@ -49,7 +47,6 @@ my_function("Emil", "Tobias", "Linus")
 def my_function(greeting, *names):
     for name in names:
         print(greeting, name)
-
 
 my_function("Hello", "Emil", "Tobias", "Linus")
 
@@ -116,11 +113,7 @@ def show_info(**myvar):
     print("Age:", myvar["age"])
     print("All data:", myvar)
 
-show_info(
-    name="Tobias",
-    age=30,
-    city="Bergen"
-)
+show_info( name="Tobias", age=30,city="Bergen")
 
 # ============================================================
 # 8. Using **kwargs with Regular Arguments
